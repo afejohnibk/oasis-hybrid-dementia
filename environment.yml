@@ -1,0 +1,21 @@
+name: oasis-hybrid-dementia
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.8
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - torch=1.9.0
+  - torchvision=0.10.0
+  - tensorflow=2.6.0
+  - efficientnet-pytorch
+  - pyyaml
+  - jupyterlab
+  - pip
+  - pip:
+      - opencv-python
+      - seaborn
+      - tqdm

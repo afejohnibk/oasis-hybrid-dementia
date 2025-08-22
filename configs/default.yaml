@@ -1,0 +1,33 @@
+model:
+  name: hybrid_model
+  architectures:
+    - ResNet50
+    - DenseNet121
+    - EfficientNetB0
+
+training:
+  batch_size: 32
+  learning_rate: 0.001
+  num_epochs: 50
+  optimizer: Adam
+  loss_function: CrossEntropyLoss
+
+data:
+  dataset_path: data/processed
+  num_classes: 4
+  input_size: 224
+
+evaluation:
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
+
+logging:
+  log_dir: logs
+  log_level: INFO
+
+device:
+  use_cuda: true
+  cuda_device: 0
